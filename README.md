@@ -84,7 +84,7 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 
 #### Resources
 
-- ASCII Table
+- [ASCII table](https://man7.org/linux/man-pages/man7/ascii.7.html) lists octal, decimal, and hex values for printable characters and control codes. In a hex dump, `0d 0a` means carriage return followed by line feed (CRLF). For offline lookup on Linux, use `man 7 ascii` with the manual installed.
 - [ory/kratos](https://github.com/ory/kratos): **Identity management** system for user authentication
 - [bitwarden/server](https://github.com/bitwarden/server): **Password manager backend** for secure credential storage
 - [KeePassXreboot/keepassxc](https://github.com/KeePassXreboot/keepassxc): **Password manager** with cross-platform support
