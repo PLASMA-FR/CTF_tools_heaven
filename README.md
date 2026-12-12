@@ -232,6 +232,7 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 - [Autopsy](https://www.sleuthkit.org/autopsy/): **digital forensics platform** built on The Sleuth Kit
 - [Foremost](https://www.kali.org/tools/foremost/): **file carving** by header and footer signatures
 - [ExifTool](https://exiftool.org/): **metadata reader and writer** for images, audio and documents
+- [pnggroup/pngcheck](https://github.com/pnggroup/pngcheck): **PNG structure and checksum validator**. Use `pngcheck -v image.png` to list chunk types, offsets, and lengths.
 - [binwalk](https://github.com/ReFirmLabs/binwalk): **firmware analysis** tool for finding and extracting embedded files
 - [bulk_extractor](https://github.com/simsong/bulk_extractor): scan files and disk images for **emails, URLs and card numbers** without parsing the file system
 - [sleuthkit/sleuthkit](https://github.com/sleuthkit/sleuthkit): **Disk forensic toolkit** for filesystem analysis
