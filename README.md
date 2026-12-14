@@ -257,6 +257,8 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 
 ### Resources
 
+- [W3C PNG header reference](https://www.w3.org/TR/png-3/#11IHDR): **image dimensions in a hex dump**. Read the eight bytes after `IHDR` as two big-endian integers, width first. For example, `00 00 02 44 00 00 00 A4` means 580 × 164 pixels.
+
 **Packet capture practice.** Which IPv4 address did the DHCP server assign to the client?
 Download Wireshark’s four-packet [dhcp.pcap sample](https://raw.githubusercontent.com/wireshark/wireshark/v4.4.0/test/captures/dhcp.pcap) and read it locally with [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html).
 
