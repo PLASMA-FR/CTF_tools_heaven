@@ -99,7 +99,7 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 - [CTF-Wiki/CTF-Wiki](https://github.com/CTF-Wiki/CTF-Wiki): **CTF knowledge base** covering the basic techniques, organized by topic
 - [apsdehal/awesome-ctf](https://github.com/apsdehal/awesome-ctf): **curated list** of CTF frameworks, libraries, resources and software
 
-**Try a CyberChef recipe.** Enter `NDMgNTQgNDY=` and add **From Base64**. The output is `43 54 46`. Add **From Hex** below it to read `CTF`.
+[Open the CyberChef recipe](https://gchq.github.io/CyberChef/#recipe=From_Base64%28%29From_Hex%28%29&input=TkRNZ05UUWdORFk9) or try it offline with `NDMgNTQgNDY=`. **From Base64** gives `43 54 46`. **From Hex** then converts those bytes to `CTF`.
 
 ## Cryptography [My Favorite]
 
