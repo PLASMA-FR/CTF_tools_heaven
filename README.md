@@ -257,7 +257,7 @@ Feel free to open an **issue** or **pull request** if you have tools to add or i
 
 ### Resources
 
-- [W3C PNG header reference](https://www.w3.org/TR/png-3/#11IHDR): **image dimensions from IHDR**. Download [python-logo.png](https://raw.githubusercontent.com/python/pythondotorg/1d4331c4c2ce20397282d216975c5f205a453ffe/static/img/python-logo.png) and run `od -An -j16 -N8 -tx1 python-logo.png`. Read each four-byte group in big-endian order. The width is `00 00 02 44` (580 pixels) and the height is `00 00 00 a4` (164 pixels).
+- [W3C PNG header reference](https://www.w3.org/TR/png-3/#11IHDR): **image dimensions from IHDR**. Download [python-logo.png](https://raw.githubusercontent.com/python/pythondotorg/1d4331c4c2ce20397282d216975c5f205a453ffe/static/img/python-logo.png) and run `od -An -j16 -N8 -tx1 python-logo.png`. `-j16` skips the PNG signature (8 bytes), chunk length (4) and `IHDR` type (4). The next two big-endian integers give the width (`00 00 02 44` = 580) and height (`00 00 00 a4` = 164) in pixels.
 
 **Packet capture practice.** Which IPv4 address did the DHCP server assign to the client?
 Download Wireshark’s four-packet [dhcp.pcap sample](https://raw.githubusercontent.com/wireshark/wireshark/v4.4.0/test/captures/dhcp.pcap) and read it locally with [tcpdump](https://www.tcpdump.org/manpages/tcpdump.1.html).
